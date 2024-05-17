@@ -1,0 +1,15 @@
+pkgbase = linux-firmware-ayn-odin2
+	pkgdesc = Firmware files for Linux
+	pkgver = r1.4316ad6
+	pkgrel = 1
+	epoch = 1
+	url = https://gitea.classfun.cn:4443/renegade-project/linux-firmware-qcom
+	arch = aarch64
+	license = custom
+	makedepends = git
+	makedepends = rsync
+	options = !strip
+	source = git+https://gitea.classfun.cn:4443/renegade-project/linux-firmware-qcom#branch=qcs8550/ayn/odin2
+	sha256sums = SKIP
+
+pkgname = linux-firmware-ayn-odin2
